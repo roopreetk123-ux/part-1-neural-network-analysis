@@ -1,0 +1,4 @@
+Experiment,Hidden Layers,Neurons,Activation,Epochs,Batch Size,Accuracy
+Experiment 1,2,"16,8",relu,50,16,0.9850000143051147
+Experiment 2,2,"32,16",relu,100,16,0.9800000190734863
+Experiment 3,2,"64,32",tanh,100,32,0.9775000214576721
